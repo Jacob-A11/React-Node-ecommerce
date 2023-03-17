@@ -1,6 +1,6 @@
 import React from "react";
 import "./style.css";
-import { Link, BrowserRouter, Route, Routes } from "react-router-dom";
+import { Link, Route, Routes } from "react-router-dom";
 import AdminHome from "./AdminHome";
 import { Box } from "@chakra-ui/react";
 
@@ -10,16 +10,21 @@ function Admin() {
       <nav>
         <ul className="admin-menu">
           <li>
-            <Link to="/">Home</Link>
+            <Link to="/admin">Home</Link>
           </li>
           <li>
-            <Link to="/">Order</Link>
+            <Link to="/admin/orders">Order</Link>
           </li>
           <li>
-            <Link to="/">Products</Link>
+            <Link to="/admin/products">Products</Link>
           </li>
         </ul>
       </nav>
+      <Box mt="10">
+        <Routes>
+          <Route path="/" element={<AdminHome />} />
+        </Routes>
+      </Box>
     </div>
   );
 }
