@@ -1,5 +1,3 @@
-https://user-images.githubusercontent.com/84639970/226336865-730156f4-196f-4787-bb6b-2c5ecf09a123.mp4
-
 # Run the Project
 
 ### Backend
@@ -9,9 +7,9 @@ https://user-images.githubusercontent.com/84639970/226336865-730156f4-196f-4787-
 - Open a new file named .env
 
 ```environment
-    MONGO_URI=mongodb+srv://user:passworrd@seyit.jwhpjae.mongodb.net/?retryWrites=true&w=majority
-    JWT_SECRET=sdgkMKEVlm3v23kl_n423vGG3b_TVnm234xnv23
-    JWT_REFRESH_SECRET=rerv1jv15v1CVBnasd23jnv1j3123nvrqwr23
+    MONGO_URI=your_mongodb_connection_string_here
+    JWT_SECRET=your_jwt_secret_here
+    JWT_REFRESH_SECRET=your_jwt_refresh_secret_here
 ```
 
 - and type your mongodb URI
